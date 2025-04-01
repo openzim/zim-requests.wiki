@@ -22,7 +22,11 @@ Some notes:
 - topics with less than 5 videos are automatically ignored
 - you MUST still update the list of topics in https://farm.openzim.org/recipes/ted_topic_all everytime a new topic is added
 
-### Devdocs 
+### Others 
+
+Other families of recipes (devdocs, freecodecamp, phet, ...) do not need extra configuration.
+
+Example for devdocs:
 
 ```bash
 # set context / secrets
@@ -34,18 +38,4 @@ recipesauto --zimfarm-username $ZIMFARM_USER --zimfarm-password $ZIMFARM_PASSWOR
 
 # apply
 recipesauto --zimfarm-username $ZIMFARM_USER --zimfarm-password $ZIMFARM_PASSWORD devdocs -p
-```
-
-### Freecodecamp 
-
-```bash
-# set context / secrets
-export ZIMFARM_USER="xxxx"
- export ZIMFARM_PASSWORD="xxxx"
-
-# dry-run
-recipesauto --zimfarm-username $ZIMFARM_USER --zimfarm-password $ZIMFARM_PASSWORD freecodecamp
-
-# apply
-recipesauto --zimfarm-username $ZIMFARM_USER --zimfarm-password $ZIMFARM_PASSWORD freecodecamp -p
 ```
